@@ -29,3 +29,7 @@
 - `scripts/capture_atlas.mjs`：无头浏览器截屏验收
 - `resources/template.html`：图谱页面模板
 - `assets/`：README 效果示例截图
+
+## 开源协议
+
+[MIT](./LICENSE)
